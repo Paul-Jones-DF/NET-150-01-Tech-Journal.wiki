@@ -1,8 +1,25 @@
 Welcome to the NET-150-01-Tech-Journal wiki!
 
-Lab 1-1: 9/3/2021 A lab teaching the basic commands of a command prompt as well as how to access a command prompt
+**Lab 1-1: 9/3/2021 A lab teaching the basic commands of a command prompt as well as how to access a command prompt**
 * nslookup: a command used to identify the Domain Name System (DNS) of addresses or websites 
 * ipconfig: shows the user the IP configuration of the device they are using
 * ping: sends a packet to an address with the goal of checking communication and connection
 * tracert: this command involves picking an end address and traces the trip your packets would make in order to get to this address form your own
 * you can open a command prompt in windows by searching up cmd in the windows search bar
+
+**9/7/2021**
+* Open System Interconnect (OSI): network protocol with 7 layers
+* application, Presentation, Session, Transport, network, data link, physical
+* 7 application layer: the data that the computer sent or received
+* 6 presentation layer: compresses and encrypts information
+* 5 session layer: sets up and tears down sessions between computers
+* 4 transport layer: assigns a port to determine what the data is for
+* 3 network layer: ip address of the sender and receiver.
+* 2 data link: routes and defines how the packet goes onto the media
+* 1 Physical Layer: physical send the packages to where they need to go
+* protocol: guideline on how to respond to a situation
+* local area network, metropolitan area network, wide area network
+* LAN: computer network connecting multiple computers within a small area
+* * bus connects multiple computers over one cable, ring creates a token ring to disperse information, star computers connected to central brain, mesh heavily interconnected network with redundancy, star-mesh hybrid network combining two parts
+* MAN:
+* WAN:
