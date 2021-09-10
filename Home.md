@@ -23,3 +23,17 @@ Welcome to the NET-150-01-Tech-Journal wiki!
 * * bus connects multiple computers over one cable, ring creates a token ring to disperse information, star computers connected to central brain, mesh heavily interconnected network with redundancy, star-mesh hybrid network combining two parts
 * MAN:
 * WAN:
+
+
+9/10/2021
+* MAC address: 6 bytes (48 bits)dress inside the computer 
+ * shows you manufacturer of NIC card
+ * last 3 bytes show you unique identifier
+* 3 parts of ip addresses
+* * network: address of the network
+* * host: id of the host 
+* * MAC Address:
+* 
+* 
+* 
+* 
