@@ -33,6 +33,12 @@ Welcome to the NET-150-01-Tech-Journal wiki!
 * * network: address of the network
 * * host: id of the host 
 * * MAC Address:
+
+
+9/14/2021
+* 
+* 
+* 
 * 
 * 
 * 
