@@ -27,17 +27,15 @@ Welcome to the NET-150-01-Tech-Journal wiki!
 
 9/10/2021
 * MAC address: 6 bytes (48 bits)dress inside the computer 
- * shows you manufacturer of NIC card
- * last 3 bytes show you unique identifier
-* 3 parts of ip addresses
-* * network: address of the network
-* * host: id of the host 
-* * MAC Address:
-
+*  * shows you manufacturer of NIC card
+*  * last 3 bytes show you unique identifier
+* 2 parts of ip addresses 32 bits
+* * network id
+* * pc identifier
 
 9/14/2021
-* 
-* 
+* arp: protocol by which connection requests are made
+* broadcast: FF:FF:FF:FF ip message which addresses every computer within the Lan
 * 
 * 
 * 
