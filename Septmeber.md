@@ -1,4 +1,4 @@
-Welcome to the NET-150-01-Tech-Journal wiki!
+Welcome to the NET-150-01-Tech-Journal wiki for September!
 
 **Lab 1-1: 9/3/2021 A lab teaching the basic commands of a command prompt as well as how to access a command prompt**
 * nslookup: a command used to identify the Domain Name System (DNS) of addresses or websites 
@@ -36,6 +36,11 @@ Welcome to the NET-150-01-Tech-Journal wiki!
 9/14/2021
 * arp: protocol by which connection requests are made
 * broadcast: FF:FF:FF:FF ip message which addresses every computer within the Lan
+
+9/21/2021
+* subnet mask: tells you unique identifiers for a network
+* Default Gateway: address for the router of the network
+* multilayer switch: accesses more than one singular layer of the osi working on both 2 and 3
 * 
 * 
 * 
