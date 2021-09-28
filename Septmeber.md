@@ -41,6 +41,11 @@ Welcome to the NET-150-01-Tech-Journal wiki for September!
 * subnet mask: tells you unique identifiers for a network
 * Default Gateway: address for the router of the network
 * multilayer switch: accesses more than one singular layer of the osi working on both 2 and 3
+
+9/28/2021
+* what protocol resolves layer 2 addresses from layer 3 addresses
+* * ARP protocol
+* Pc arps for default gateway
 * 
 * 
 * 
